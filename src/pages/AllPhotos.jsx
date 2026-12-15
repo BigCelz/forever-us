@@ -9,6 +9,13 @@ import img07 from "../assets/img007.jpeg";
 import img08 from "../assets/img08.jpeg";
 import img09 from "../assets/img09.jpeg";
 import img10 from "../assets/img10.jpeg";
+import img11 from "../assets/img11.jpeg";
+import img12 from "../assets/img12.jpeg";
+import img13 from "../assets/img13.jpeg";
+import img14 from "../assets/img14.jpeg";
+import img15 from "../assets/img15.jpeg";
+import img16 from "../assets/img16.jpeg";
+import img17 from "../assets/img17.jpeg";
 
 const photos = [
   { src: img01, alt: "Photo 1" },
@@ -21,6 +28,13 @@ const photos = [
   { src: img08, alt: "Photo 8" },
   { src: img09, alt: "Photo 9" },
   { src: img10, alt: "Photo 10" },
+  { src: img11, alt: "Photo 11" },
+  { src: img12, alt: "Photo 12" },
+  { src: img13, alt: "Photo 13" },
+  { src: img14, alt: "Photo 14" },
+  { src: img15, alt: "Photo 15" },
+  { src: img16, alt: "Photo 16" },
+  { src: img17, alt: "Photo 17" },
 ];
 
 export default function AllPhotos() {

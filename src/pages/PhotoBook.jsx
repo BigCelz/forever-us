@@ -2,11 +2,15 @@ import { Link } from "react-router-dom";
 import img01 from "../assets/img01.jpeg";
 import img02 from "../assets/img02.jpeg";
 import img03 from "../assets/img03.jpeg";
+import img16 from "../assets/img16.jpeg";
+import img11 from "../assets/img11.jpeg";
 
 const photos = [
   { src: img01, caption: "The proposal" },
+  { src: img11, caption: "Engagement shot" },
   { src: img02, caption: "First trip together" },
   { src: img03, caption: "Engagement shoot" },
+  { src: img16, caption: "Engagement shoot" },
 ];
 
 export default function PhotoBook() {
